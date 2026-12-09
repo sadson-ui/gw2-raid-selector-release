@@ -1,11 +1,13 @@
-# Raid Selector 0.1.1.0
+# Raid Selector 0.1.1.1
 
 Nexus-only addon release [Download Latest Release](https://github.com/sadson-ui/gw2-raid-selector-release/releases/latest/download/nexus_raid_selector.dll)
 
 ## Changes
+# 0.1.1.1
+- fix for 211939 build
 # 0.1.1.0
-- Added an optional UI style, disabled by default
-- Added background image and opacity control for the Quickjoin window
+- Added an optional new UI style, disabled by default
+- Added a background image and opacity control for the Quickjoin window
 # 0.1.0.9
 - Added a changelog window with release notes from this README and a Settings button to open it
 - Added a Quick Access notification badge when an existing installation updates, cleared when the changelog is opened
