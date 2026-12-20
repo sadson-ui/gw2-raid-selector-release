@@ -1,8 +1,10 @@
-# Raid Selector 0.1.1.1
+# Raid Selector 0.1.1.3
 
 Nexus-only addon release [Download Latest Release](https://github.com/sadson-ui/gw2-raid-selector-release/releases/latest/download/nexus_raid_selector.dll)
 
 ## Changes
+# 0.1.1.3
+- re-wrote addon stuff for more stability
 # 0.1.1.2
 - fix for 211604 build
 # 0.1.1.1
